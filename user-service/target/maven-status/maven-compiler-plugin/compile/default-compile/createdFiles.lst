@@ -1,0 +1,7 @@
+com\minifood\userservice\model\User.class
+com\minifood\userservice\controller\UserController.class
+com\minifood\userservice\config\WebConfig.class
+com\minifood\userservice\payload\RegisterRequest.class
+com\minifood\userservice\payload\LoginRequest.class
+com\minifood\userservice\UserServiceApplication.class
+com\minifood\userservice\service\UserStore.class

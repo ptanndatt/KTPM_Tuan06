@@ -1,0 +1,27 @@
+:: Tạo thư mục gốc
+mkdir "D:\DocumentHK2\KienTruc\Mini Food"
+cd /d "D:\DocumentHK2\KienTruc\Mini Food"
+
+:: Clone hoặc copy 5 project vào đây
+mkdir frontend user-service food-service order-service payment-service
+
+:: Nếu muốn tự tạo từng service Spring Boot bằng Spring Initializr rồi dán code đè:
+:: Project: Maven, Language: Java, Spring Boot 3.x, Java 21, Dependency: Spring Web
+
+:: Chạy backend
+cd /d "D:\DocumentHK2\KienTruc\Mini Food\user-service"
+mvn spring-boot:run
+
+cd /d "D:\DocumentHK2\KienTruc\Mini Food\food-service"
+mvn spring-boot:run
+
+cd /d "D:\DocumentHK2\KienTruc\Mini Food\order-service"
+mvn spring-boot:run
+
+cd /d "D:\DocumentHK2\KienTruc\Mini Food\payment-service"
+mvn spring-boot:run
+
+:: Chạy frontend
+cd /d "D:\DocumentHK2\KienTruc\Mini Food\frontend"
+npm install
+npm run dev

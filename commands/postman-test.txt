@@ -1,0 +1,36 @@
+1) Register
+POST http://localhost:8081/register
+{
+  "fullName": "Dat Moi",
+  "email": "datmoi@gmail.com",
+  "password": "123456",
+  "role": "USER"
+}
+
+2) Login
+POST http://localhost:8081/login
+{
+  "email": "user@mini.local",
+  "password": "123456"
+}
+
+3) Get foods
+GET http://localhost:8082/foods
+
+4) Create order
+POST http://localhost:8083/orders
+{
+  "userId": 2,
+  "paymentMethod": "COD",
+  "items": [
+    { "foodId": 1, "quantity": 2 },
+    { "foodId": 3, "quantity": 1 }
+  ]
+}
+
+5) Payment
+POST http://localhost:8084/payments
+{
+  "orderId": 1,
+  "method": "COD"
+}

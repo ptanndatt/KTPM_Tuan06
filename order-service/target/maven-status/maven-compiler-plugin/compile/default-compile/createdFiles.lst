@@ -1,0 +1,14 @@
+com\minifood\orderservice\config\WebConfig.class
+com\minifood\orderservice\model\OrderItem.class
+com\minifood\orderservice\model\OrderRequest.class
+com\minifood\orderservice\model\Order.class
+com\minifood\orderservice\model\UserResponse.class
+com\minifood\orderservice\model\FoodInfo.class
+com\minifood\orderservice\controller\OrderController.class
+com\minifood\orderservice\model\CreateOrderRequest.class
+com\minifood\orderservice\model\UpdateOrderStatusRequest.class
+com\minifood\orderservice\OrderServiceApplication.class
+com\minifood\orderservice\model\OrderItemRequest.class
+com\minifood\orderservice\service\OrderStore.class
+com\minifood\orderservice\model\FoodResponse.class
+com\minifood\orderservice\model\CreateOrderRequest$Item.class

@@ -1,0 +1,6 @@
+com\minifood\paymentservice\model\OrderResponse.class
+com\minifood\paymentservice\config\WebConfig.class
+com\minifood\paymentservice\controller\PaymentController.class
+com\minifood\paymentservice\model\PaymentRequest.class
+com\minifood\paymentservice\PaymentServiceApplication.class
+com\minifood\paymentservice\model\UpdateOrderStatusRequest.class

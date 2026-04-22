@@ -1,0 +1,5 @@
+com\minifood\foodservice\controller\FoodController.class
+com\minifood\foodservice\config\WebConfig.class
+com\minifood\foodservice\model\Food.class
+com\minifood\foodservice\FoodServiceApplication.class
+com\minifood\foodservice\service\FoodStore.class
